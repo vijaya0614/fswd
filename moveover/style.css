@@ -1,0 +1,9 @@
+div{
+    height:100px;
+    width:100px;
+    position:absolute;
+    background-color: aquamarine;
+    border: 5px;
+    border-style: solid;
+
+}

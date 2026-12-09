@@ -1,0 +1,15 @@
+function ChatMessage(props) {
+    const {message,sender }=props;
+    if(sender=="user"){
+      return (<div>   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHQ3V29WLjT5GB2D7afLWVSshBhLM_FjlHMoLyTmIAHQ&s=10" style= {{ height:"30px" , width:"30px", display:"inline"}}></img>
+        <h3 style={{display:"inline"}}> {message}</h3> </div>);
+    }
+        else {
+            return (<div>   <img src="data:image/png;base64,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" style= {{ height:"30px" , width:"30px", display:"inline"}}></img>
+        <h3 style={{display:"inline"}}> {message}</h3> </div>);
+
+        }
+
+    
+}
+export default ChatMessage;
